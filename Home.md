@@ -44,7 +44,7 @@ Hyväksi koettu tapa tehdä työ vaiheittain on laittaa ensin kuntoon algoritmin
 
 * Dokumentaatio 10 p
    * Aiheen määrittely 2p
-   * Ongelman toteutus 3p
+   * Toteutusdokumentti 3p
    * Testaus 3p (myös suorituskykytestaus!)
    * Käyttöohje 2p
 
