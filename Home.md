@@ -48,11 +48,11 @@ Hyväksi koettu tapa tehdä työ vaiheittain on laittaa ensin kuntoon algoritmin
    * Testaus 3p (myös suorituskykytestaus!)
    * Käyttöohje 2p
 
-* Arvostelu kurssin aikana 20p
+* Arvostelu kurssin aikana 17p
     * Vertaisarvioinnit 2 * 2p = 4p
-    * Viikkopalautukset 1p +  5 x 3p = 16 p
+    * Viikkopalautukset 1p +  4 x 3p = 13 p
 
-(Yhteensä 60 p)
+(Yhteensä 57 p)
 
 Kurssin hyväksytysti suorittaminen vaatii ohjelmalta itsetoteutettuja tietorakenteita sekä toiminnallisuutta. Kukin työ arvioidaan omana kokonaisuutenaan, alla viitteelliset pisterajat.
 
