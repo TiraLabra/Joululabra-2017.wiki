@@ -1,31 +1,31 @@
-# Tietorakenteiden harjoitustyö periodi 2, syksy 2017
+# Tietorakenteiden harjoitustyö, Joulun intensiivijakso 2017
 ## Ohjaaja
 
-* Mauri Karlin, (sukunimi@cs.helsinki.fi), telegrammissa @rovaniemii 
+* Saska Dönges (etunimi@cs.helsinki.fi), saskeli@IRCnet 
 
 ## Aloitustilaisuus
-Kaikille pakollinen aloitustilaisuus keskiviikkona 1.11. klo 14.15 - 15.00 luokassa D123. 
+Kaikille pakollinen aloitustilaisuus keskiviikkona 19.12. klo 12 - 13 luokassa B222. 
 
-Jos et pääse paikalle, ota yhteyttä ohjaajaan. 
+**Jos et pääse paikalle, ota yhteyttä ohjaajaan**. 
 
 ## IRC ja telegram
 Kurssin IRC-kanava on **#tiralabra2017** @IRCnet.
 Kurssin [telegram-kanava](https://t.me/tkttiralabra).
 
-Käytän itse melkein pelkästään telegrammia, joten minut saa sieltä varmemmin kiinni.
+Käytän itse käytännössä ainoastaan ircciä, joten minut saa sieltä varmemmin kiinni.
 
 ## Ohjaus
-* Keskiviikkoisin klo 14-16 luokassa B221 **HUOM** 22.11 oleva paja on siirretty torstaihin 23.11 klo 16-18 luokkaan BK107
-* Ota yhteyttä sähköpostilla tai telegrammissa jos haluaisit tavata johonkin muuhun aikaan
+* Ohjausajat päätetään aloitusluennolla
+* Ota yhteyttä sähköpostilla tai ircissä jos haluaisit tavata johonkin muuhun aikaan
 * Ohjausaikoihin voi tulla muutoksia
 
 ## Demotilaisuus
 Ilmoitetaan kurssin edetessä.
 
 ## Kurssin suorittaminen
-Kurssin työmäärä on opintopisteiden (4) perusteella n. 107 tuntia. Varaudu siis käyttämään työhön 15-20 tuntia viikossa jokaisella viikolla.
+Kurssin työmäärä on opintopisteiden (4) perusteella n. 107 tuntia. Varaudu siis käyttämään työhön paljon aika jokaiseen deadlineen.
  
-Kurssilla opiskelija toteuttaa ohjelman, joka ratkaisee jonkin ohjelmointiongelman. Ongelmanratkaisuun käytetään sopivia algoritmeja sekä tietorakenteita. Oppimismatriisin tiedoista poiketen, opiskelja valitsee ratkaistavan ongelman yhdessä ohjaajan kanssa. Suoritus ei edellytä oman algoritmin kehittämistä. Tämäkin on mahdollista, mikäli opiskelija haluaa haastavamman aiheen. Keskeistä työssä on, että ohjelma on toimiva ja tehokas. Sen tulee kaikissa tapauksissa antaa nopeasti oikea vastaus. Työn aiheesta riippuu, miten suuria tapauksia ohjelman tulee pystyä käsittelemään. Tämä sovitaan ohjaajan kanssa. Mahdollisia aiheita voi katsoa [täältä](Aiheita).
+Kurssilla opiskelija toteuttaa ohjelman, joka ratkaisee jonkin ohjelmointiongelman. Ongelmanratkaisuun käytetään sopivia algoritmeja sekä tietorakenteita. Aihe valitaan yhdessä ohjaajan kanssa. Suoritus ei edellytä oman algoritmin kehittämistä. Tämäkin on mahdollista, mikäli opiskelija haluaa haastavamman aiheen. Keskeistä työssä on, että ohjelma on toimiva ja tehokas. Sen tulee kaikissa tapauksissa antaa nopeasti oikea vastaus. Työn aiheesta riippuu, miten suuria tapauksia ohjelman tulee pystyä käsittelemään. Tämä sovitaan ohjaajan kanssa. Mahdollisia aiheita voi katsoa [täältä](Aiheita).
 
 Kurssi pidetään osittain verkkokurssina, kaikki viikoittaiset palautukset tapahtuvat verkon kautta. Ainoa pakollinen tapaaminen laitoksella on aloitusluento sekä loppudemot. Lisätietoa palautuksista [täällä](Palautukset).
 
