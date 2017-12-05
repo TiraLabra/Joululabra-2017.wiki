@@ -1,6 +1,6 @@
 # Viikko 1: 
 
-* Palautus 1: sunnuntaina 5.11. klo 23.59
+* Palautus 1:
     * Aihe, käytettävä ohjelmointikieli ja työn laajuus päätetty. 
         * Juttele tarvittaessa ohjaajan kanssa. Jos toteutat jonkin valmiista aiheista Javalla ja kaikki on selvää, voit siirtyä suoraan määrittelydokumentin kirjoittamiseen. Jos haluat toteuttaa työn täysin omasta aiheesta tai erikoisemmalla kielellä, kannattaa asiasta jutella ennen palautuksen tekemistä.
     * Dokumentaatio: Määrittelydokumentti valmis. 
@@ -10,7 +10,7 @@
 
 # Viikko 2:
 
-* Palautus 2: sunnuntaina 12.11. klo 23.59
+* Palautus 2:
     * Dokumentaatio: Kirjoitettu koodi on selkeää ja kommentoitua (esim. Javalla tehdyssä työssä Javadoc-kommentit).
     * Viikkoraportti numero 2: ks. [Palautukset](Palautukset)
     * Ohjelma: Aloitettu ydinalueen toteutus käyttäen tarvittaessa esim. Javan valmiita tietorakenteita (ArrayList, HashMap yms.). Nämä korvataan myöhemmin omilla tietorakenteilla, mutta useissa tapauksissa ohjelman toteutus on helpompi aloittaa jostain muusta kuin tietorakenteista.
@@ -18,20 +18,20 @@
 
 # Viikko 3:
 
-* Ensimmäiset vertaisarvioinnit jaettiin 22.11. Katso tiralabtoolista linkki katselmoitavaan repoon. Vertaisarvionnin deadline on 29.11 klo 23.59
+* Ensimmäiset vertaisarvioinnit jaetaan viikon deadlinen jälkeen. Katso tiralabtoolista linkki katselmoitavaan repoon. Vertaisarvionnin deadline on viikon 4 deadline.
 * Salli issuet vertaisarviointia varten, katso [Issueiden luonnin salliminen repoon](Issueiden-luonnin-salliminen-repoon)
 
-* Palautus 3: sunnuntaina 19.11. klo 23.59
+* Palautus 3:
     * Dokumentaatio: Kirjoitettu koodi selkeää ja kommentoitua.
     * Viikkoraportti numero 3
     * Ohjelma: Ohjelman ydinalue edennyt, aloitettu mahdollisesti jo omien tietorakenteiden toteutus.
     * Testaus: Koodin *kattava* yksikkötestaus.
 
 # Viikko 4:
-* Toiset vertaisarvioinnit jaettiin 30.11. Katso tiralabtoolista linkki katselmoitavaan repoon. Vertaisarvionnin deadline on 7.12 klo 23.59
+* Toiset vertaisarvioinnit jaetaan viikon 4 deadlinen jälkeen. Katso tiralabtoolista linkki katselmoitavaan repoon. Vertaisarvionnin deadline on viikon 5 deadline.
 
-* Palautus 4: sunnuntaina 26.11 klo 23.59
-    * Ensimmäinen vertaisarviointi tehtynä (Löydät linkin katselmoitavaan repoon tiralabtoolista, deadline 29.11)
+* Palautus 4:
+    * Ensimmäinen vertaisarviointi tehtynä (Löydät linkin katselmoitavaan repoon tiralabtoolista)
     * Dokumentaatio: Koodi kommentoitua. Aloitettu kirjoittamaan toteutus- ja testausdokumentaatiota.
     * Viikkoraportti numero 4
     * Ohjelma: Ohjelman ydintoiminta valmis. Omia tietorakenteita aloitettu.
@@ -39,22 +39,14 @@
 
 # Viikko 5:
 
-* Palautus 5: sunnuntaina 03.12 klo 23.59
-   * Toinen vertaisarviointi tehtynä (Löydät linkin katselmoitavaan repoon tiralabtoolista, deadline 7.12)
-   * Dokumentaatio: Koodi kommentoitua. Aloitettu kirjoittamaan toteutus- ja testausdokumentaatiota.
+* Palautus 5:
+   * Toinen vertaisarviointi tehtynä (Löydät linkin katselmoitavaan repoon tiralabtoolista)
+   * Dokumentaatio: Koodi kommentoitua. Kirjoitettu toteutus- ja testausdokumentaatiota.
    * Viikkoraportti numero 5
-   * Ohjelma: Ohjelman ydintoiminta valmis. Omia tietorakenteita aloitettu.
-   * Testaus: Koodin *kattava* yksikkötestaus. Aloitettu suorituskyky- tai muu aiheeseen sopiva testaus.
+   * Ohjelma: Ohjelman ydintoiminta valmis. Teitorakenteet ja algoritmit pääsääntöisesti toteutettu itse.
+   * Testaus: Koodin *kattava* yksikkötestaus. Tehty suorituskyky- tai muuta aiheeseen sopivaa testausta.
 
-# Viikko 6:
-
-* Palautus 6: sunnuntaina 10.12. klo 23.59
-   * Dokumentaatio: Kirjoitettu koodi kommentoitua. Toteutus- ja testausdokumentaatiota kirjoitettu.
-   * Viikkoraportti numero 6
-   * Ohjelma: Tietorakenteet ja algoritmit toteutettu itse. 
-   * Testaus: Koodin *kattava* yksikkötestaus. Suorituskykytestausta tehty.
-
-# LOPULLINEN PALAUTUS sunnuntaina 17.12. klo 23.59
+# LOPULLINEN PALAUTUS: 
 * Dokumentaatio: 
     * 100% selkeää ja kommentoitu koodi (jos käytit Javaa, generoi Javadoc ja lisää palautukseen)
     * Valmiit dokumentit:
