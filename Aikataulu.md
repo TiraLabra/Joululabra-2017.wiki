@@ -1,4 +1,4 @@
-# Viikko 1: 
+# Viikko 1: Lauantai 23.12.
 
 * Palautus 1:
     * Aihe, käytettävä ohjelmointikieli ja työn laajuus päätetty. 
@@ -8,7 +8,7 @@
     * Versionhallinta: Alustettu versionhallinta (Github). Kaikki palautettava lisätään versionhallintaan, sähköpostilla ei palauteta mitään! Salli issuet vertaisarviointia varten, katso [Issueiden luonnin salliminen repoon](Issueiden-luonnin-salliminen-repoon)
     * Rekisteröidytty labtooliin: [http://tiralabtool.herokuapp.com/register](http://tiralabtool.herokuapp.com/register)
 
-# Viikko 2:
+# Viikko 2: Perjantai 29.12.
 
 * Palautus 2:
     * Dokumentaatio: Kirjoitettu koodi on selkeää ja kommentoitua (esim. Javalla tehdyssä työssä Javadoc-kommentit).
@@ -16,18 +16,18 @@
     * Ohjelma: Aloitettu ydinalueen toteutus käyttäen tarvittaessa esim. Javan valmiita tietorakenteita (ArrayList, HashMap yms.). Nämä korvataan myöhemmin omilla tietorakenteilla, mutta useissa tapauksissa ohjelman toteutus on helpompi aloittaa jostain muusta kuin tietorakenteista.
     * Testaus: Koodin *kattava* yksikkötestaus. (esim. Javalla tehdyssä työssä JUnit)
 
-# Viikko 3:
+# Viikko 3: Torstai 4.1.
 
 * Ensimmäiset vertaisarvioinnit jaetaan viikon deadlinen jälkeen. Katso tiralabtoolista linkki katselmoitavaan repoon. Vertaisarvionnin deadline on viikon 4 deadline.
 * Salli issuet vertaisarviointia varten, katso [Issueiden luonnin salliminen repoon](Issueiden-luonnin-salliminen-repoon)
 
-* Palautus 3:
+* Palautus 3: 
     * Dokumentaatio: Kirjoitettu koodi selkeää ja kommentoitua.
     * Viikkoraportti numero 3
     * Ohjelma: Ohjelman ydinalue edennyt, aloitettu mahdollisesti jo omien tietorakenteiden toteutus.
     * Testaus: Koodin *kattava* yksikkötestaus.
 
-# Viikko 4:
+# Viikko 4: Tiistai 9.1.
 * Toiset vertaisarvioinnit jaetaan viikon 4 deadlinen jälkeen. Katso tiralabtoolista linkki katselmoitavaan repoon. Vertaisarvionnin deadline on viikon 5 deadline.
 
 * Palautus 4:
@@ -37,7 +37,7 @@
     * Ohjelma: Ohjelman ydintoiminta valmis. Omia tietorakenteita aloitettu.
     * Testaus: Koodin *kattava* yksikkötestaus. Aloitettu suorituskyky- tai muu aiheeseen sopiva testaus (kirjoita näistä testausdokumenttiin). 
 
-# Viikko 5:
+# Viikko 5: Sunnuntai 14.1
 
 * Palautus 5:
    * Toinen vertaisarviointi tehtynä (Löydät linkin katselmoitavaan repoon tiralabtoolista)
@@ -46,7 +46,7 @@
    * Ohjelma: Ohjelman ydintoiminta valmis. Teitorakenteet ja algoritmit pääsääntöisesti toteutettu itse.
    * Testaus: Koodin *kattava* yksikkötestaus. Tehty suorituskyky- tai muuta aiheeseen sopivaa testausta.
 
-# LOPULLINEN PALAUTUS: 
+# LOPULLINEN PALAUTUS: Sunnuntai 21.1.
 * Dokumentaatio: 
     * 100% selkeää ja kommentoitu koodi (jos käytit Javaa, generoi Javadoc ja lisää palautukseen)
     * Valmiit dokumentit:
