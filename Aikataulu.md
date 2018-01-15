@@ -46,6 +46,11 @@
    * Ohjelma: Ohjelman ydintoiminta valmis. Teitorakenteet ja algoritmit pääsääntöisesti toteutettu itse.
    * Testaus: Koodin *kattava* yksikkötestaus. Tehty suorituskyky- tai muuta aiheeseen sopivaa testausta.
 
+# DEMO: Keskiviikko 17.1.
+
+* Luokassa B119.
+* Valmistaudu pitämään lyhyt muutaman minutin esitys. Koodia ei tarvitse esitellä. Olellista on ohjelman toiminta.
+
 # LOPULLINEN PALAUTUS: Sunnuntai 21.1.
 * Dokumentaatio: 
     * 100% selkeää ja kommentoitu koodi (jos käytit Javaa, generoi Javadoc ja lisää palautukseen)
